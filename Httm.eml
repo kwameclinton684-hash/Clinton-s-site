@@ -1,0 +1,1378 @@
+MIME-Version: 1.0
+Date: Fri, 11 Dec 2026 00:25:54 +0400
+Message-ID: <CAH4H8wwVq2HsZnsaZZ-os8COkE6F0R-iDB7mey2VzxmeSaEcPA@mail.gmail.com>
+Subject: Httm
+From: Kwame Clinton <kwameclinton684@gmail.com>
+To: Kwame Clinton <kwameclinton684@gmail.com>
+Content-Type: multipart/alternative; boundary="000000000000ecc80806624d618e"
+
+--000000000000ecc80806624d618e
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"UTF-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+<title>Clinton's Esthetic World =E2=80=94 Gaming Consoles & Smart Lighting<=
+/title>
+<style>
+:root{
+--bg:#0b0b12; --panel:#14141f; --panel2:#1c1c2b;
+--text:#eef0ff; --muted:#9a9ab5;
+--accent:#8b5cf6; --accent2:#22d3ee; --sale:#f43f5e;
+--radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+background:var(--bg); color:var(--text);
+font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+line-height:1.5; -webkit-font-smoothing:antialiased;
+}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inheri=
+t}
+input{font:inherit}
+
+/* ---------- HEADER ---------- */
+header{
+position:sticky;top:0;z-index:50;
+display:flex;align-items:center;gap:16px;
+padding:14px 24px;
+background:rgba(11,11,18,.85);
+backdrop-filter:blur(12px);
+border-bottom:1px solid #23233a;
+}
+.logo{display:flex;flex-direction:column;line-height:1.1;min-width:0}
+.logo b{
+font-size:clamp(13px,2.1vw,19px);
+letter-spacing:2px;white-space:nowrap;
+background:linear-gradient(90deg,var(--accent),var(--accent2));
+-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.logo
+span{font-size:10px;color:var(--muted);letter-spacing:1.5px;text-transform:=
+uppercase}
+.search{
+flex:1;min-width:0;max-width:420px;margin-left:auto;
+display:flex;align-items:center;gap:8px;
+background:var(--panel2);border:1px solid #2a2a40;
+border-radius:999px;padding:9px 16px;
+}
+.search
+input{background:none;border:none;outline:none;color:var(--text);width:100%=
+}
+.search input::placeholder{color:var(--muted)}
+.cart-btn{
+position:relative;display:flex;align-items:center;gap:8px;
+background:linear-gradient(135deg,var(--accent),#6d28d9);
+padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px;
+transition:transform .15s, box-shadow .15s;flex-shrink:0;
+box-shadow:0 4px 18px rgba(139,92,246,.35);
+}
+.cart-btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px
+rgba(139,92,246,.5)}
+.badge{
+position:absolute;top:-6px;right:-6px;min-width:20px;height:20px;
+background:var(--accent2);color:#04202a;border-radius:999px;
+font-size:11px;font-weight:800;display:grid;place-items:center;padding:0
+5px;
+}
+
+/* ---------- HERO ---------- */
+.hero{
+position:relative;overflow:hidden;
+padding:72px 24px 64px;text-align:center;
+}
+.hero::before{
+content:"";position:absolute;inset:-40% 20% auto;
+height:400px;
+background:radial-gradient(circle,rgba(139,92,246,.28),transparent 65%);
+filter:blur(40px);pointer-events:none;
+}
+.hero h1{
+position:relative;font-size:clamp(30px,6vw,54px);
+font-weight:800;letter-spacing:-1px;line-height:1.1;margin-bottom:16px;
+}
+.hero h1 em{
+font-style:normal;
+background:linear-gradient(90deg,var(--accent2),var(--accent));
+-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{position:relative;color:var(--muted);max-width:520px;margin:0 auto
+28px;font-size:16px}
+.hero-cta{
+position:relative;display:inline-block;
+padding:14px 34px;border-radius:999px;font-weight:700;
+background:linear-gradient(135deg,var(--accent2),#0891b2);color:#04202a;
+box-shadow:0 6px 28px rgba(34,211,238,.35);transition:transform .15s;
+}
+.hero-cta:hover{transform:translateY(-2px)}
+
+/* ---------- FILTERS ---------- */
+.toolbar{
+display:flex;flex-wrap:wrap;gap:10px;justify-content:center;
+padding:0 24px 36px;
+}
+.pill{
+padding:9px 20px;border-radius:999px;font-size:14px;font-weight:600;
+background:var(--panel2);border:1px solid #2a2a40;color:var(--muted);
+transition:.18s;
+}
+.pill:hover{border-color:var(--accent);color:var(--text)}
+.pill.active{
+background:linear-gradient(135deg,var(--accent),#6d28d9);
+color:#fff;border-color:transparent;
+box-shadow:0 4px 18px rgba(139,92,246,.4);
+}
+
+/* ---------- GRID ---------- */
+.grid{
+display:grid;gap:20px;
+grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+max-width:1240px;margin:0 auto;padding:0 24px 80px;
+}
+.card{
+background:var(--panel);border:1px solid
+#23233a;border-radius:var(--radius);
+overflow:hidden;display:flex;flex-direction:column;
+transition:transform .2s, border-color .2s, box-shadow .2s;
+}
+.card:hover{transform:translateY(-4px);border-color:#3d3d5c;box-shadow:0
+12px 32px rgba(0,0,0,.45)}
+.thumb{
+position:relative;height:170px;display:grid;place-items:center;
+font-size:64px;user-select:none;
+}
+.thumb.consoles{background:linear-gradient(135deg,#2e1065,#1e1b4b)}
+.thumb.lights{background:linear-gradient(135deg,#4c0519,#3b0764)}
+.thumb.bulbs{background:linear-gradient(135deg,#083344,#0c4a6e)}
+.thumb.accessories{background:linear-gradient(135deg,#052e2b,#064e3b)}
+.tag{
+position:absolute;top:10px;left:10px;font-size:10px;font-weight:800;
+letter-spacing:1px;text-transform:uppercase;padding:4px
+10px;border-radius:999px;
+}
+.tag.sale{background:var(--sale);color:#fff}
+.tag.new{background:var(--accent2);color:#04202a}
+.tag.best{background:var(--accent);color:#fff}
+.card-body{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cat-label{font-size:10px;letter-spacing:1.4px;text-transform:uppercase;col=
+or:var(--accent2)}
+.card-body h3{font-size:15px;font-weight:650;line-height:1.3}
+.desc{font-size:12.5px;color:var(--muted);flex:1}
+.row{display:flex;align-items:center;justify-content:space-between;margin-t=
+op:10px}
+.price{font-size:19px;font-weight:800}
+.old{font-size:13px;color:var(--muted);text-decoration:line-through;margin-=
+left:6px;font-weight:400}
+.add{
+background:var(--panel2);border:1px solid #3d3d5c;border-radius:10px;
+padding:8px 14px;font-size:13px;font-weight:700;transition:.15s;
+}
+.add:hover{background:var(--accent);border-color:var(--accent)}
+.empty-msg{grid-column:1/-1;text-align:center;color:var(--muted);padding:60=
+px
+0}
+
+/* ---------- OVERLAY ---------- */
+.overlay{
+position:fixed;inset:0;background:rgba(0,0,0,.6);
+backdrop-filter:blur(3px);opacity:0;pointer-events:none;
+transition:opacity .25s;z-index:90;
+}
+.overlay.show{opacity:1;pointer-events:auto}
+
+/* ---------- CART DRAWER ---------- */
+.drawer{
+position:fixed;top:0;right:0;height:100%;width:400px;max-width:100%;
+background:var(--panel);border-left:1px solid #23233a;z-index:100;
+display:flex;flex-direction:column;
+transform:translateX(100%);transition:transform .3s cubic-bezier(.4,0,.2,1)=
+;
+}
+.drawer.show{transform:translateX(0)}
+.drawer-head{
+display:flex;align-items:center;justify-content:space-between;
+padding:20px;border-bottom:1px solid #23233a;
+}
+.drawer-head h2{font-size:17px;letter-spacing:.5px}
+.close{font-size:24px;color:var(--muted);line-height:1;padding:4px
+8px;border-radius:8px}
+.close:hover{color:var(--text);background:var(--panel2)}
+.drawer-items{flex:1;overflow-y:auto;padding:16px
+20px;display:flex;flex-direction:column;gap:14px}
+.cart-item{display:flex;gap:12px;align-items:center}
+.cart-thumb{
+width:56px;height:56px;border-radius:12px;display:grid;place-items:center;
+font-size:26px;flex-shrink:0;
+}
+.cart-info{flex:1;min-width:0}
+.cart-info
+h4{font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text=
+-overflow:ellipsis}
+.cart-info
+.p{font-size:13px;color:var(--accent2);font-weight:700;margin-top:2px}
+.qty{display:flex;align-items:center;gap:8px;margin-top:6px}
+.qty button{
+width:24px;height:24px;border-radius:6px;background:var(--panel2);
+border:1px solid
+#3d3d5c;font-size:14px;line-height:1;display:grid;place-items:center;
+}
+.qty button:hover{background:var(--accent);border-color:var(--accent)}
+.qty span{font-size:13px;min-width:16px;text-align:center}
+.remove{color:var(--muted);font-size:11px;text-decoration:underline;margin-=
+left:auto}
+.remove:hover{color:var(--sale)}
+.cart-empty{text-align:center;color:var(--muted);padding:60px
+20px;font-size:14px}
+.drawer-foot{padding:20px;border-top:1px solid
+#23233a;display:flex;flex-direction:column;gap:10px}
+.line{display:flex;justify-content:space-between;font-size:13.5px;color:var=
+(--muted)}
+.line.total{font-size:18px;font-weight:800;color:var(--text);margin-top:4px=
+}
+.checkout-btn{
+padding:14px;border-radius:12px;font-weight:800;font-size:15px;margin-top:6=
+px;
+background:linear-gradient(135deg,var(--accent),#6d28d9);
+box-shadow:0 6px 22px rgba(139,92,246,.4);transition:transform .15s;
+}
+.checkout-btn:hover{transform:translateY(-2px)}
+.checkout-btn:disabled{opacity:.4;cursor:not-allowed;transform:none;box-sha=
+dow:none}
+
+/* ---------- MODAL ---------- */
+.modal{
+position:fixed;inset:0;z-index:110;display:grid;place-items:center;
+padding:20px;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-box{
+background:var(--panel);border:1px solid #23233a;border-radius:20px;
+width:100%;max-width:440px;max-height:90vh;overflow-y:auto;
+padding:28px;transform:scale(.96);transition:transform .25s;
+}
+.modal.show .modal-box{transform:scale(1)}
+.modal-box h2{font-size:20px;margin-bottom:6px}
+.modal-box .sub{color:var(--muted);font-size:13px;margin-bottom:20px}
+.field{margin-bottom:14px}
+.field
+label{display:block;font-size:11.5px;letter-spacing:.6px;text-transform:upp=
+ercase;color:var(--muted);margin-bottom:6px}
+.field input{
+width:100%;padding:11px 14px;border-radius:10px;
+background:var(--panel2);border:1px solid
+#2a2a40;color:var(--text);outline:none;
+}
+.field input:focus{border-color:var(--accent)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.success{text-align:center;padding:10px 0}
+.success .check{
+width:64px;height:64px;border-radius:50%;margin:0 auto 18px;
+background:linear-gradient(135deg,var(--accent2),#0891b2);
+display:grid;place-items:center;font-size:32px;color:#04202a;
+}
+.success h2{margin-bottom:8px}
+.success p{color:var(--muted);font-size:14px;margin-bottom:6px}
+.success
+.order-num{color:var(--accent2);font-weight:800;font-size:16px;letter-spaci=
+ng:1px}
+
+/* ---------- TOAST ---------- */
+.toast{
+position:fixed;bottom:24px;left:50%;transform:translate(-50%,80px);
+background:var(--panel2);border:1px solid var(--accent);border-radius:12px;
+padding:12px 22px;font-size:13.5px;font-weight:600;z-index:200;
+opacity:0;transition:.3s;box-shadow:0 8px 30px rgba(0,0,0,.5);
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* ---------- FOOTER ---------- */
+footer{
+border-top:1px solid #23233a;padding:34px 24px;text-align:center;
+color:var(--muted);font-size:12.5px;
+}
+footer b{
+display:block;margin-bottom:6px;font-size:13px;letter-spacing:2px;
+background:linear-gradient(90deg,var(--accent),var(--accent2));
+-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+
+@media(max-width:640px){
+header{padding:12px 16px;gap:10px}
+.logo b{font-size:12px;letter-spacing:1px}
+.logo span{display:none}
+.search{padding:8px 12px}
+.cart-btn{padding:9px 14px;font-size:13px}
+.hero{padding:56px 20px 44px}
+.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;pa=
+dding:0
+16px 60px}
+.thumb{height:130px;font-size:48px}
+.card-body{padding:12px}
+.card-body h3{font-size:13.5px}
+.desc{display:none}
+.price{font-size:16px}
+.add{padding:7px 10px;font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class=3D"logo">
+<b>CLINTON'S ESTHETIC WORLD</b>
+<span>Gaming & Smart Lighting</span>
+</div>
+<div class=3D"search">
+<span>=F0=9F=94=8D</span>
+<input id=3D"search" type=3D"text" placeholder=3D"Search consoles, lights,
+accessories...">
+</div>
+<button class=3D"cart-btn" id=3D"cartBtn">
+=F0=9F=9B=92 Cart
+<span class=3D"badge" id=3D"cartCount">0</span>
+</button>
+</header>
+
+<section class=3D"hero">
+<h1>Level Up Your <em>Setup</em></h1>
+<p>Consoles, RGB room lighting, smart bulbs, and pro gaming gear =E2=80=94 =
+all in
+one place. Free shipping over $100.</p>
+<button class=3D"hero-cta"
+onclick=3D"document.getElementById('shop').scrollIntoView({behavior:'smooth=
+'})">Shop
+Now</button>
+</section>
+
+<div class=3D"toolbar" id=3D"shop">
+<button class=3D"pill active" data-cat=3D"all">All Products</button>
+<button class=3D"pill" data-cat=3D"consoles">Gaming Consoles</button>
+<button class=3D"pill" data-cat=3D"lights">Room Lights</button>
+<button class=3D"pill" data-cat=3D"bulbs">Smart Bulbs</button>
+<button class=3D"pill" data-cat=3D"accessories">Accessories</button>
+</div>
+
+<main class=3D"grid" id=3D"grid"></main>
+
+<footer>
+<b>CLINTON'S ESTHETIC WORLD</b>
+Gaming consoles =C2=B7 Room lighting =C2=B7 Smart bulbs =C2=B7 Accessories
+</footer>
+
+<!-- Cart drawer -->
+<div class=3D"overlay" id=3D"overlay"></div>
+<aside class=3D"drawer" id=3D"drawer">
+<div class=3D"drawer-head">
+<h2>Your Cart</h2>
+<button class=3D"close" id=3D"closeCart">=C3=97</button>
+</div>
+<div class=3D"drawer-items" id=3D"cartItems"></div>
+<div class=3D"drawer-foot" id=3D"cartFoot"></div>
+</aside>
+
+<!-- Checkout modal -->
+<div class=3D"modal" id=3D"modal">
+<div class=3D"modal-box" id=3D"modalBox"></div>
+</div>
+
+<div class=3D"toast" id=3D"toast"></div>
+
+<script>
+/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D PRODUCT DATA =3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D */
+const CAT_LABELS =3D {
+consoles: 'Gaming Consoles',
+lights: 'Room Lights',
+bulbs: 'Smart Bulbs',
+accessories: 'Accessories'
+};
+
+const PRODUCTS =3D [
+// Consoles
+{id:1, name:'PlayStation 5 Slim', cat:'consoles', price:499.99, emoji:'=F0=
+=9F=8E=AE',
+tag:'Best Seller', desc:'1TB SSD, 4K gaming, DualSense included'},
+{id:2, name:'Xbox Series X', cat:'consoles', price:479.99, emoji:'=F0=9F=95=
+=B9=EF=B8=8F',
+tag:'', desc:'12 TFLOPS, 1TB SSD, Game Pass ready'},
+{id:3, name:'Nintendo Switch OLED', cat:'consoles', price:349.99,
+emoji:'=F0=9F=91=BE', tag:'New', desc:'7" OLED screen, handheld + docked'},
+{id:4, name:'Retro Mini Console', cat:'consoles', price:89.99, emoji:'=F0=
+=9F=93=BA',
+tag:'Sale', old:119.99, desc:'200+ built-in classics, HDMI output'},
+// Room lights
+{id:5, name:'RGB LED Strip 5m', cat:'lights', price:29.99, emoji:'=F0=9F=92=
+=A1',
+tag:'Best Seller', desc:'App control, music sync, 16M colors'},
+{id:6, name:'"Game On" Neon Sign', cat:'lights', price:44.99, emoji:'=E2=9A=
+=A1',
+tag:'', desc:'USB powered, wall mount, warm glow'},
+{id:7, name:'Galaxy Star Projector', cat:'lights', price:59.99, emoji:'=F0=
+=9F=8C=8C',
+tag:'New', desc:'Nebula + stars, Bluetooth speaker, remote'},
+{id:8, name:'Hexagon Wall Panels (6pk)', cat:'lights', price:79.99,
+emoji:'=F0=9F=94=B7', tag:'', desc:'Modular touch panels, 16M colors'},
+// Smart bulbs
+{id:9, name:'Wi-Fi Smart Bulb 4-Pack', cat:'bulbs', price:39.99,
+emoji:'=F0=9F=92=A1', tag:'Best Seller', desc:'Alexa & Google, dimmable, no=
+ hub
+needed'},
+{id:10, name:'RGB Color Smart Bulb', cat:'bulbs', price:14.99, emoji:'=F0=
+=9F=8C=88',
+tag:'', desc:'E26 base, 16M colors, app + voice control'},
+{id:11, name:'Motion Sensor Smart Bulb', cat:'bulbs', price:22.99,
+emoji:'=F0=9F=91=81=EF=B8=8F', tag:'New', desc:'Auto-on when you enter, ene=
+rgy saving'},
+{id:12, name:'Smart Plug + Bulb Bundle', cat:'bulbs', price:34.99,
+emoji:'=F0=9F=94=8C', tag:'Sale', old:44.99, desc:'Starter kit, schedules &
+routines'},
+// Accessories
+{id:13, name:'Wireless Gaming Headset', cat:'accessories', price:89.99,
+emoji:'=F0=9F=8E=A7', tag:'Best Seller', desc:'7.1 surround, 30h battery,
+noise-cancel mic'},
+{id:14, name:'Pro Wireless Controller', cat:'accessories', price:64.99,
+emoji:'=F0=9F=8E=AE', tag:'', desc:'Hall-effect sticks, back paddles, PC + =
+console'},
+{id:15, name:'Gaming Mouse 16K DPI', cat:'accessories', price:49.99,
+emoji:'=F0=9F=96=B1=EF=B8=8F', tag:'', desc:'RGB, 8 programmable buttons, l=
+ightweight'},
+{id:16, name:'Mechanical Keyboard TKL', cat:'accessories', price:99.99,
+emoji:'=E2=8C=A8=EF=B8=8F', tag:'New', desc:'Hot-swap switches, RGB, alumin=
+um frame'}
+];
+
+/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D STATE =3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D */
+let cart =3D JSON.parse(localStorage.getItem('cew_cart') || '{}');
+let activeCat =3D 'all';
+let searchTerm =3D '';
+
+const $ =3D id =3D> document.getElementById(id);
+const money =3D n =3D> '$' + n.toFixed(2);
+const findProduct =3D id =3D> PRODUCTS.find(p =3D> p.id =3D=3D=3D Number(id=
+));
+
+/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D RENDER PRODUCTS =3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D */
+function renderProducts(){
+const grid =3D $('grid');
+const list =3D PRODUCTS.filter(p =3D>
+(activeCat =3D=3D=3D 'all' || p.cat =3D=3D=3D activeCat) &&
+p.name.toLowerCase().includes(searchTerm.toLowerCase())
+);
+
+if(!list.length){
+grid.innerHTML =3D '<div class=3D"empty-msg">No products found. Try a diffe=
+rent
+search.</div>';
+return;
+}
+
+grid.innerHTML =3D list.map(p =3D> {
+const tagClass =3D p.tag =3D=3D=3D 'Sale' ? 'sale' : p.tag =3D=3D=3D 'New' =
+? 'new' :
+'best';
+return `
+<article class=3D"card">
+<div class=3D"thumb ${p.cat}">
+${p.tag ? `<span class=3D"tag ${tagClass}">${p.tag}</span>` : ''}
+${p.emoji}
+</div>
+<div class=3D"card-body">
+<span class=3D"cat-label">${CAT_LABELS[p.cat]}</span>
+<h3>${p.name}</h3>
+<p class=3D"desc">${p.desc}</p>
+<div class=3D"row">
+<div>
+<span class=3D"price">${money(p.price)}</span>
+${p.old ? `<span class=3D"old">${money(p.old)}</span>` : ''}
+</div>
+<button class=3D"add" onclick=3D"addToCart(${p.id})">Add</button>
+</div>
+</div>
+</article>`;
+}).join('');
+}
+
+/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D CART =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D */
+function saveCart(){
+localStorage.setItem('cew_cart', JSON.stringify(cart));
+}
+
+function cartCount(){
+return Object.values(cart).reduce((a, b) =3D> a + b, 0);
+}
+
+function cartSubtotal(){
+return Object.entries(cart).reduce((sum, [id, qty]) =3D> {
+const p =3D findProduct(id);
+return p ? sum + p.price * qty : sum;
+}, 0);
+}
+
+function addToCart(id){
+cart[id] =3D (cart[id] || 0) + 1;
+saveCart();
+renderCart();
+toast(`${findProduct(id).name} added to cart`);
+openCart();
+}
+
+function changeQty(id, delta){
+cart[id] =3D (cart[id] || 0) + delta;
+if(cart[id] <=3D 0) delete cart[id];
+saveCart();
+renderCart();
+}
+
+function removeItem(id){
+delete cart[id];
+saveCart();
+renderCart();
+}
+
+function renderCart(){
+const itemsEl =3D $('cartItems');
+const footEl =3D $('cartFoot');
+$('cartCount').textContent =3D cartCount();
+
+const entries =3D Object.entries(cart);
+
+if(!entries.length){
+itemsEl.innerHTML =3D '<div class=3D"cart-empty">Your cart is empty.<br>Tim=
+e to
+gear up. =F0=9F=8E=AE</div>';
+footEl.innerHTML =3D '';
+return;
+}
+
+itemsEl.innerHTML =3D entries.map(([id, qty]) =3D> {
+const p =3D findProduct(id);
+if(!p) return '';
+return `
+<div class=3D"cart-item">
+<div class=3D"cart-thumb ${p.cat}">${p.emoji}</div>
+<div class=3D"cart-info">
+<h4>${p.name}</h4>
+<div class=3D"p">${money(p.price)}</div>
+<div class=3D"qty">
+<button onclick=3D"changeQty(${id}, -1)">=E2=88=92</button>
+<span>${qty}</span>
+<button onclick=3D"changeQty(${id}, 1)">+</button>
+<button class=3D"remove" onclick=3D"removeItem(${id})">Remove</button>
+</div>
+</div>
+</div>`;
+}).join('');
+
+const sub =3D cartSubtotal();
+const shipping =3D sub >=3D 100 ? 0 : 9.99;
+const total =3D sub + shipping;
+
+footEl.innerHTML =3D `
+<div class=3D"line"><span>Subtotal</span><span>${money(sub)}</span></div>
+<div class=3D"line"><span>Shipping</span><span>${shipping =3D=3D=3D 0 ? 'FR=
+EE' :
+money(shipping)}</span></div>
+${shipping > 0 ? `<div class=3D"line" style=3D"color:var(--accent2)">Add
+${money(100 - sub)} for free shipping</div>` : ''}
+<div class=3D"line total"><span>Total</span><span>${money(total)}</span></d=
+iv>
+<button class=3D"checkout-btn" onclick=3D"openCheckout()">Checkout</button>
+`;
+}
+
+/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D DRAWER =3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D */
+function openCart(){
+$('drawer').classList.add('show');
+$('overlay').classList.add('show');
+}
+function closeCart(){
+$('drawer').classList.remove('show');
+$('overlay').classList.remove('show');
+}
+
+/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D CHECKOUT =3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D */
+function openCheckout(){
+if(!cartCount()) return;
+const sub =3D cartSubtotal();
+const shipping =3D sub >=3D 100 ? 0 : 9.99;
+const total =3D sub + shipping;
+
+$('modalBox').innerHTML =3D `
+<h2>Checkout</h2>
+<p class=3D"sub">Total: <strong
+style=3D"color:var(--accent2)">${money(total)}</strong> =C2=B7 ${cartCount(=
+)}
+item(s)</p>
+<form id=3D"checkoutForm">
+<div class=3D"field">
+<label>Full Name</label>
+<input required type=3D"text" placeholder=3D"Alex Rivera">
+</div>
+<div class=3D"field">
+<label>Email</label>
+<input required type=3D"email" placeholder=3D"alex@example.com">
+</div>
+<div class=3D"field">
+<label>Shipping Address</label>
+<input required type=3D"text" placeholder=3D"123 Neon Street, Dubai">
+</div>
+<div class=3D"field">
+<label>Card Number</label>
+<input required type=3D"text" inputmode=3D"numeric" placeholder=3D"4242 424=
+2 4242
+4242" maxlength=3D"19">
+</div>
+<div class=3D"two">
+<div class=3D"field">
+<label>Expiry</label>
+<input required type=3D"text" placeholder=3D"MM/YY" maxlength=3D"5">
+</div>
+<div class=3D"field">
+<label>CVC</label>
+<input required type=3D"text" inputmode=3D"numeric" placeholder=3D"123"
+maxlength=3D"4">
+</div>
+</div>
+<button type=3D"submit" class=3D"checkout-btn" style=3D"width:100%">Place O=
+rder =E2=80=94
+${money(total)}</button>
+<p
+style=3D"text-align:center;color:var(--muted);font-size:11px;margin-top:12p=
+x">
+Demo checkout =E2=80=94 no real payment is processed
+</p>
+</form>
+`;
+
+$('modal').classList.add('show');
+$('checkoutForm').addEventListener('submit', e =3D> {
+e.preventDefault();
+placeOrder();
+});
+}
+
+function placeOrder(){
+const orderNum =3D 'CEW-' + Math.floor(100000 + Math.random() * 900000);
+cart =3D {};
+saveCart();
+renderCart();
+closeCart();
+
+$('modalBox').innerHTML =3D `
+<div class=3D"success">
+<div class=3D"check">=E2=9C=93</div>
+<h2>Order Confirmed!</h2>
+<p>Thanks for shopping with Clinton's Esthetic World.</p>
+<p>Order number:</p>
+<div class=3D"order-num">${orderNum}</div>
+<p style=3D"margin-top:14px">A confirmation email is on its way.</p>
+<button class=3D"checkout-btn" style=3D"width:100%;margin-top:20px"
+onclick=3D"closeModal()">Continue Shopping</button>
+</div>
+`;
+}
+
+function closeModal(){
+$('modal').classList.remove('show');
+}
+
+/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D TOAST =3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D */
+let toastTimer;
+function toast(msg){
+const el =3D $('toast');
+el.textContent =3D msg;
+el.classList.add('show');
+clearTimeout(toastTimer);
+toastTimer =3D setTimeout(() =3D> el.classList.remove('show'), 2200);
+}
+
+/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D EVENTS =3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D */
+document.querySelectorAll('.pill').forEach(pill =3D> {
+pill.addEventListener('click', () =3D> {
+document.querySelectorAll('.pill').forEach(p =3D>
+p.classList.remove('active'));
+pill.classList.add('active');
+activeCat =3D pill.dataset.cat;
+renderProducts();
+});
+});
+
+$('search').addEventListener('input', e =3D> {
+searchTerm =3D e.target.value;
+renderProducts();
+});
+
+$('cartBtn').addEventListener('click', openCart);
+$('closeCart').addEventListener('click', closeCart);
+$('overlay').addEventListener('click', () =3D> {
+closeCart();
+closeModal();
+});
+document.addEventListener('keydown', e =3D> {
+if(e.key =3D=3D=3D 'Escape'){ closeCart(); closeModal(); }
+});
+
+/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D INIT =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D */
+renderProducts();
+renderCart();
+</script>
+</body>
+</html>
+
+--000000000000ecc80806624d618e
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div style=3D"font-size:inherit">&lt;!DOCTYPE html&gt;<br style=3D"font-siz=
+e:inherit">&lt;html lang=3D&quot;en&quot;&gt;<br style=3D"font-size:inherit=
+">&lt;head&gt;<br style=3D"font-size:inherit">&lt;meta charset=3D&quot;UTF-=
+8&quot;&gt;<br style=3D"font-size:inherit">&lt;meta name=3D&quot;viewport&q=
+uot; content=3D&quot;width=3Ddevice-width, initial-scale=3D1.0&quot;&gt;<br=
+ style=3D"font-size:inherit">&lt;title&gt;Clinton&#39;s Esthetic World =E2=
+=80=94 Gaming Consoles &amp; Smart Lighting&lt;/title&gt;<br style=3D"font-=
+size:inherit">&lt;style&gt;<br style=3D"font-size:inherit">  :root{<br styl=
+e=3D"font-size:inherit">    --bg:#0b0b12; --panel:#14141f; --panel2:#1c1c2b=
+;<br style=3D"font-size:inherit">    --text:#eef0ff; --muted:#9a9ab5;<br st=
+yle=3D"font-size:inherit">    --accent:#8b5cf6; --accent2:#22d3ee; --sale:#=
+f43f5e;<br style=3D"font-size:inherit">    --radius:16px;<br style=3D"font-=
+size:inherit">  }<br style=3D"font-size:inherit">  *{box-sizing:border-box;=
+margin:0;padding:0}<br style=3D"font-size:inherit">  body{<br style=3D"font=
+-size:inherit">    background:var(--bg); color:var(--text);<br style=3D"fon=
+t-size:inherit">    font-family:system-ui,-apple-system,&quot;Segoe UI&quot=
+;,Roboto,sans-serif;<br style=3D"font-size:inherit">    line-height:1.5; -w=
+ebkit-font-smoothing:antialiased;<br style=3D"font-size:inherit">  }<br sty=
+le=3D"font-size:inherit">  button{font:inherit;cursor:pointer;border:none;b=
+ackground:none;color:inherit}<br style=3D"font-size:inherit">  input{font:i=
+nherit}<br style=3D"font-size:inherit"><br style=3D"font-size:inherit">  /*=
+ ---------- HEADER ---------- */<br style=3D"font-size:inherit">  header{<b=
+r style=3D"font-size:inherit">    position:sticky;top:0;z-index:50;<br styl=
+e=3D"font-size:inherit">    display:flex;align-items:center;gap:16px;<br st=
+yle=3D"font-size:inherit">    padding:14px 24px;<br style=3D"font-size:inhe=
+rit">    background:rgba(11,11,18,.85);<br style=3D"font-size:inherit">    =
+backdrop-filter:blur(12px);<br style=3D"font-size:inherit">    border-botto=
+m:1px solid #23233a;<br style=3D"font-size:inherit">  }<br style=3D"font-si=
+ze:inherit">  .logo{display:flex;flex-direction:column;line-height:1.1;min-=
+width:0}<br style=3D"font-size:inherit">  .logo b{<br style=3D"font-size:in=
+herit">    font-size:clamp(13px,2.1vw,19px);<br style=3D"font-size:inherit"=
+>    letter-spacing:2px;white-space:nowrap;<br style=3D"font-size:inherit">=
+    background:linear-gradient(90deg,var(--accent),var(--accent2));<br styl=
+e=3D"font-size:inherit">    -webkit-background-clip:text;background-clip:te=
+xt;color:transparent;<br style=3D"font-size:inherit">  }<br style=3D"font-s=
+ize:inherit">  .logo span{font-size:10px;color:var(--muted);letter-spacing:=
+1.5px;text-transform:uppercase}<br style=3D"font-size:inherit">  .search{<b=
+r style=3D"font-size:inherit">    flex:1;min-width:0;max-width:420px;margin=
+-left:auto;<br style=3D"font-size:inherit">    display:flex;align-items:cen=
+ter;gap:8px;<br style=3D"font-size:inherit">    background:var(--panel2);bo=
+rder:1px solid #2a2a40;<br style=3D"font-size:inherit">    border-radius:99=
+9px;padding:9px 16px;<br style=3D"font-size:inherit">  }<br style=3D"font-s=
+ize:inherit">  .search input{background:none;border:none;outline:none;color=
+:var(--text);width:100%}<br style=3D"font-size:inherit">  .search input::pl=
+aceholder{color:var(--muted)}<br style=3D"font-size:inherit">  .cart-btn{<b=
+r style=3D"font-size:inherit">    position:relative;display:flex;align-item=
+s:center;gap:8px;<br style=3D"font-size:inherit">    background:linear-grad=
+ient(135deg,var(--accent),#6d28d9);<br style=3D"font-size:inherit">    padd=
+ing:10px 18px;border-radius:999px;font-weight:600;font-size:14px;<br style=
+=3D"font-size:inherit">    transition:transform .15s, box-shadow .15s;flex-=
+shrink:0;<br style=3D"font-size:inherit">    box-shadow:0 4px 18px rgba(139=
+,92,246,.35);<br style=3D"font-size:inherit">  }<br style=3D"font-size:inhe=
+rit">  .cart-btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgb=
+a(139,92,246,.5)}<br style=3D"font-size:inherit">  .badge{<br style=3D"font=
+-size:inherit">    position:absolute;top:-6px;right:-6px;min-width:20px;hei=
+ght:20px;<br style=3D"font-size:inherit">    background:var(--accent2);colo=
+r:#04202a;border-radius:999px;<br style=3D"font-size:inherit">    font-size=
+:11px;font-weight:800;display:grid;place-items:center;padding:0 5px;<br sty=
+le=3D"font-size:inherit">  }<br style=3D"font-size:inherit"><br style=3D"fo=
+nt-size:inherit">  /* ---------- HERO ---------- */<br style=3D"font-size:i=
+nherit">  .hero{<br style=3D"font-size:inherit">    position:relative;overf=
+low:hidden;<br style=3D"font-size:inherit">    padding:72px 24px 64px;text-=
+align:center;<br style=3D"font-size:inherit">  }<br style=3D"font-size:inhe=
+rit">  .hero::before{<br style=3D"font-size:inherit">    content:&quot;&quo=
+t;;position:absolute;inset:-40% 20% auto;<br style=3D"font-size:inherit">  =
+  height:400px;<br style=3D"font-size:inherit">    background:radial-gradie=
+nt(circle,rgba(139,92,246,.28),transparent 65%);<br style=3D"font-size:inhe=
+rit">    filter:blur(40px);pointer-events:none;<br style=3D"font-size:inher=
+it">  }<br style=3D"font-size:inherit">  .hero h1{<br style=3D"font-size:in=
+herit">    position:relative;font-size:clamp(30px,6vw,54px);<br style=3D"fo=
+nt-size:inherit">    font-weight:800;letter-spacing:-1px;line-height:1.1;ma=
+rgin-bottom:16px;<br style=3D"font-size:inherit">  }<br style=3D"font-size:=
+inherit">  .hero h1 em{<br style=3D"font-size:inherit">    font-style:norma=
+l;<br style=3D"font-size:inherit">    background:linear-gradient(90deg,var(=
+--accent2),var(--accent));<br style=3D"font-size:inherit">    -webkit-backg=
+round-clip:text;background-clip:text;color:transparent;<br style=3D"font-si=
+ze:inherit">  }<br style=3D"font-size:inherit">  .hero p{position:relative;=
+color:var(--muted);max-width:520px;margin:0 auto 28px;font-size:16px}<br st=
+yle=3D"font-size:inherit">  .hero-cta{<br style=3D"font-size:inherit">    p=
+osition:relative;display:inline-block;<br style=3D"font-size:inherit">    p=
+adding:14px 34px;border-radius:999px;font-weight:700;<br style=3D"font-size=
+:inherit">    background:linear-gradient(135deg,var(--accent2),#0891b2);col=
+or:#04202a;<br style=3D"font-size:inherit">    box-shadow:0 6px 28px rgba(3=
+4,211,238,.35);transition:transform .15s;<br style=3D"font-size:inherit">  =
+}<br style=3D"font-size:inherit">  .hero-cta:hover{transform:translateY(-2p=
+x)}<br style=3D"font-size:inherit"><br style=3D"font-size:inherit">  /* ---=
+------- FILTERS ---------- */<br style=3D"font-size:inherit">  .toolbar{<br=
+ style=3D"font-size:inherit">    display:flex;flex-wrap:wrap;gap:10px;justi=
+fy-content:center;<br style=3D"font-size:inherit">    padding:0 24px 36px;<=
+br style=3D"font-size:inherit">  }<br style=3D"font-size:inherit">  .pill{<=
+br style=3D"font-size:inherit">    padding:9px 20px;border-radius:999px;fon=
+t-size:14px;font-weight:600;<br style=3D"font-size:inherit">    background:=
+var(--panel2);border:1px solid #2a2a40;color:var(--muted);<br style=3D"font=
+-size:inherit">    transition:.18s;<br style=3D"font-size:inherit">  }<br s=
+tyle=3D"font-size:inherit">  .pill:hover{border-color:var(--accent);color:v=
+ar(--text)}<br style=3D"font-size:inherit">  .pill.active{<br style=3D"font=
+-size:inherit">    background:linear-gradient(135deg,var(--accent),#6d28d9)=
+;<br style=3D"font-size:inherit">    color:#fff;border-color:transparent;<b=
+r style=3D"font-size:inherit">    box-shadow:0 4px 18px rgba(139,92,246,.4)=
+;<br style=3D"font-size:inherit">  }<br style=3D"font-size:inherit"><br sty=
+le=3D"font-size:inherit">  /* ---------- GRID ---------- */<br style=3D"fon=
+t-size:inherit">  .grid{<br style=3D"font-size:inherit">    display:grid;ga=
+p:20px;<br style=3D"font-size:inherit">    grid-template-columns:repeat(aut=
+o-fill,minmax(240px,1fr));<br style=3D"font-size:inherit">    max-width:124=
+0px;margin:0 auto;padding:0 24px 80px;<br style=3D"font-size:inherit">  }<b=
+r style=3D"font-size:inherit">  .card{<br style=3D"font-size:inherit">    b=
+ackground:var(--panel);border:1px solid #23233a;border-radius:var(--radius)=
+;<br style=3D"font-size:inherit">    overflow:hidden;display:flex;flex-dire=
+ction:column;<br style=3D"font-size:inherit">    transition:transform .2s, =
+border-color .2s, box-shadow .2s;<br style=3D"font-size:inherit">  }<br sty=
+le=3D"font-size:inherit">  .card:hover{transform:translateY(-4px);border-co=
+lor:#3d3d5c;box-shadow:0 12px 32px rgba(0,0,0,.45)}<br style=3D"font-size:i=
+nherit">  .thumb{<br style=3D"font-size:inherit">    position:relative;heig=
+ht:170px;display:grid;place-items:center;<br style=3D"font-size:inherit">  =
+  font-size:64px;user-select:none;<br style=3D"font-size:inherit">  }<br st=
+yle=3D"font-size:inherit">  .thumb.consoles{background:linear-gradient(135d=
+eg,#2e1065,#1e1b4b)}<br style=3D"font-size:inherit">  .thumb.lights{backgro=
+und:linear-gradient(135deg,#4c0519,#3b0764)}<br style=3D"font-size:inherit"=
+>  .thumb.bulbs{background:linear-gradient(135deg,#083344,#0c4a6e)}<br styl=
+e=3D"font-size:inherit">  .thumb.accessories{background:linear-gradient(135=
+deg,#052e2b,#064e3b)}<br style=3D"font-size:inherit">  .tag{<br style=3D"fo=
+nt-size:inherit">    position:absolute;top:10px;left:10px;font-size:10px;fo=
+nt-weight:800;<br style=3D"font-size:inherit">    letter-spacing:1px;text-t=
+ransform:uppercase;padding:4px 10px;border-radius:999px;<br style=3D"font-s=
+ize:inherit">  }<br style=3D"font-size:inherit">  .tag.sale{background:var(=
+--sale);color:#fff}<br style=3D"font-size:inherit">  .<a href=3D"http://tag=
+.new">tag.new</a>{background:var(--accent2);color:#04202a}<br style=3D"font=
+-size:inherit">  .tag.best{background:var(--accent);color:#fff}<br style=3D=
+"font-size:inherit">  .card-body{padding:16px;display:flex;flex-direction:c=
+olumn;gap:6px;flex:1}<br style=3D"font-size:inherit">  .cat-label{font-size=
+:10px;letter-spacing:1.4px;text-transform:uppercase;color:var(--accent2)}<b=
+r style=3D"font-size:inherit">  .card-body h3{font-size:15px;font-weight:65=
+0;line-height:1.3}<br style=3D"font-size:inherit">  .desc{font-size:12.5px;=
+color:var(--muted);flex:1}<br style=3D"font-size:inherit">  .row{display:fl=
+ex;align-items:center;justify-content:space-between;margin-top:10px}<br sty=
+le=3D"font-size:inherit">  .price{font-size:19px;font-weight:800}<br style=
+=3D"font-size:inherit">  .old{font-size:13px;color:var(--muted);text-decora=
+tion:line-through;margin-left:6px;font-weight:400}<br style=3D"font-size:in=
+herit">  .add{<br style=3D"font-size:inherit">    background:var(--panel2);=
+border:1px solid #3d3d5c;border-radius:10px;<br style=3D"font-size:inherit"=
+>    padding:8px 14px;font-size:13px;font-weight:700;transition:.15s;<br st=
+yle=3D"font-size:inherit">  }<br style=3D"font-size:inherit">  .add:hover{b=
+ackground:var(--accent);border-color:var(--accent)}<br style=3D"font-size:i=
+nherit">  .empty-msg{grid-column:1/-1;text-align:center;color:var(--muted);=
+padding:60px 0}<br style=3D"font-size:inherit"><br style=3D"font-size:inher=
+it">  /* ---------- OVERLAY ---------- */<br style=3D"font-size:inherit">  =
+.overlay{<br style=3D"font-size:inherit">    position:fixed;inset:0;backgro=
+und:rgba(0,0,0,.6);<br style=3D"font-size:inherit">    backdrop-filter:blur=
+(3px);opacity:0;pointer-events:none;<br style=3D"font-size:inherit">    tra=
+nsition:opacity .25s;z-index:90;<br style=3D"font-size:inherit">  }<br styl=
+e=3D"font-size:inherit">  .overlay.show{opacity:1;pointer-events:auto}<br s=
+tyle=3D"font-size:inherit"><br style=3D"font-size:inherit">  /* ---------- =
+CART DRAWER ---------- */<br style=3D"font-size:inherit">  .drawer{<br styl=
+e=3D"font-size:inherit">    position:fixed;top:0;right:0;height:100%;width:=
+400px;max-width:100%;<br style=3D"font-size:inherit">    background:var(--p=
+anel);border-left:1px solid #23233a;z-index:100;<br style=3D"font-size:inhe=
+rit">    display:flex;flex-direction:column;<br style=3D"font-size:inherit"=
+>    transform:translateX(100%);transition:transform .3s cubic-bezier(.4,0,=
+.2,1);<br style=3D"font-size:inherit">  }<br style=3D"font-size:inherit">  =
+.drawer.show{transform:translateX(0)}<br style=3D"font-size:inherit">  .dra=
+wer-head{<br style=3D"font-size:inherit">    display:flex;align-items:cente=
+r;justify-content:space-between;<br style=3D"font-size:inherit">    padding=
+:20px;border-bottom:1px solid #23233a;<br style=3D"font-size:inherit">  }<b=
+r style=3D"font-size:inherit">  .drawer-head h2{font-size:17px;letter-spaci=
+ng:.5px}<br style=3D"font-size:inherit">  .close{font-size:24px;color:var(-=
+-muted);line-height:1;padding:4px 8px;border-radius:8px}<br style=3D"font-s=
+ize:inherit">  .close:hover{color:var(--text);background:var(--panel2)}<br =
+style=3D"font-size:inherit">  .drawer-items{flex:1;overflow-y:auto;padding:=
+16px 20px;display:flex;flex-direction:column;gap:14px}<br style=3D"font-siz=
+e:inherit">  .cart-item{display:flex;gap:12px;align-items:center}<br style=
+=3D"font-size:inherit">  .cart-thumb{<br style=3D"font-size:inherit">    wi=
+dth:56px;height:56px;border-radius:12px;display:grid;place-items:center;<br=
+ style=3D"font-size:inherit">    font-size:26px;flex-shrink:0;<br style=3D"=
+font-size:inherit">  }<br style=3D"font-size:inherit">  .cart-info{flex:1;m=
+in-width:0}<br style=3D"font-size:inherit">  .cart-info h4{font-size:13.5px=
+;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}=
+<br style=3D"font-size:inherit">  .cart-info .p{font-size:13px;color:var(--=
+accent2);font-weight:700;margin-top:2px}<br style=3D"font-size:inherit">  .=
+qty{display:flex;align-items:center;gap:8px;margin-top:6px}<br style=3D"fon=
+t-size:inherit">  .qty button{<br style=3D"font-size:inherit">    width:24p=
+x;height:24px;border-radius:6px;background:var(--panel2);<br style=3D"font-=
+size:inherit">    border:1px solid #3d3d5c;font-size:14px;line-height:1;dis=
+play:grid;place-items:center;<br style=3D"font-size:inherit">  }<br style=
+=3D"font-size:inherit">  .qty button:hover{background:var(--accent);border-=
+color:var(--accent)}<br style=3D"font-size:inherit">  .qty span{font-size:1=
+3px;min-width:16px;text-align:center}<br style=3D"font-size:inherit">  .rem=
+ove{color:var(--muted);font-size:11px;text-decoration:underline;margin-left=
+:auto}<br style=3D"font-size:inherit">  .remove:hover{color:var(--sale)}<br=
+ style=3D"font-size:inherit">  .cart-empty{text-align:center;color:var(--mu=
+ted);padding:60px 20px;font-size:14px}<br style=3D"font-size:inherit">  .dr=
+awer-foot{padding:20px;border-top:1px solid #23233a;display:flex;flex-direc=
+tion:column;gap:10px}<br style=3D"font-size:inherit">  .line{display:flex;j=
+ustify-content:space-between;font-size:13.5px;color:var(--muted)}<br style=
+=3D"font-size:inherit">  .line.total{font-size:18px;font-weight:800;color:v=
+ar(--text);margin-top:4px}<br style=3D"font-size:inherit">  .checkout-btn{<=
+br style=3D"font-size:inherit">    padding:14px;border-radius:12px;font-wei=
+ght:800;font-size:15px;margin-top:6px;<br style=3D"font-size:inherit">    b=
+ackground:linear-gradient(135deg,var(--accent),#6d28d9);<br style=3D"font-s=
+ize:inherit">    box-shadow:0 6px 22px rgba(139,92,246,.4);transition:trans=
+form .15s;<br style=3D"font-size:inherit">  }<br style=3D"font-size:inherit=
+">  .checkout-btn:hover{transform:translateY(-2px)}<br style=3D"font-size:i=
+nherit">  .checkout-btn:disabled{opacity:.4;cursor:not-allowed;transform:no=
+ne;box-shadow:none}<br style=3D"font-size:inherit"><br style=3D"font-size:i=
+nherit">  /* ---------- MODAL ---------- */<br style=3D"font-size:inherit">=
+  .modal{<br style=3D"font-size:inherit">    position:fixed;inset:0;z-index=
+:110;display:grid;place-items:center;<br style=3D"font-size:inherit">    pa=
+dding:20px;opacity:0;pointer-events:none;transition:opacity .25s;<br style=
+=3D"font-size:inherit">  }<br style=3D"font-size:inherit">  .modal.show{opa=
+city:1;pointer-events:auto}<br style=3D"font-size:inherit">  .modal-box{<br=
+ style=3D"font-size:inherit">    background:var(--panel);border:1px solid #=
+23233a;border-radius:20px;<br style=3D"font-size:inherit">    width:100%;ma=
+x-width:440px;max-height:90vh;overflow-y:auto;<br style=3D"font-size:inheri=
+t">    padding:28px;transform:scale(.96);transition:transform .25s;<br styl=
+e=3D"font-size:inherit">  }<br style=3D"font-size:inherit">  .modal.show .m=
+odal-box{transform:scale(1)}<br style=3D"font-size:inherit">  .modal-box h2=
+{font-size:20px;margin-bottom:6px}<br style=3D"font-size:inherit">  .modal-=
+box .sub{color:var(--muted);font-size:13px;margin-bottom:20px}<br style=3D"=
+font-size:inherit">  .field{margin-bottom:14px}<br style=3D"font-size:inher=
+it">  .field label{display:block;font-size:11.5px;letter-spacing:.6px;text-=
+transform:uppercase;color:var(--muted);margin-bottom:6px}<br style=3D"font-=
+size:inherit">  .field input{<br style=3D"font-size:inherit">    width:100%=
+;padding:11px 14px;border-radius:10px;<br style=3D"font-size:inherit">    b=
+ackground:var(--panel2);border:1px solid #2a2a40;color:var(--text);outline:=
+none;<br style=3D"font-size:inherit">  }<br style=3D"font-size:inherit">  .=
+field input:focus{border-color:var(--accent)}<br style=3D"font-size:inherit=
+">  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}<br style=3D"f=
+ont-size:inherit">  .success{text-align:center;padding:10px 0}<br style=3D"=
+font-size:inherit">  .success .check{<br style=3D"font-size:inherit">    wi=
+dth:64px;height:64px;border-radius:50%;margin:0 auto 18px;<br style=3D"font=
+-size:inherit">    background:linear-gradient(135deg,var(--accent2),#0891b2=
+);<br style=3D"font-size:inherit">    display:grid;place-items:center;font-=
+size:32px;color:#04202a;<br style=3D"font-size:inherit">  }<br style=3D"fon=
+t-size:inherit">  .success h2{margin-bottom:8px}<br style=3D"font-size:inhe=
+rit">  .success p{color:var(--muted);font-size:14px;margin-bottom:6px}<br s=
+tyle=3D"font-size:inherit">  .success .order-num{color:var(--accent2);font-=
+weight:800;font-size:16px;letter-spacing:1px}<br style=3D"font-size:inherit=
+"><br style=3D"font-size:inherit">  /* ---------- TOAST ---------- */<br st=
+yle=3D"font-size:inherit">  .toast{<br style=3D"font-size:inherit">    posi=
+tion:fixed;bottom:24px;left:50%;transform:translate(-50%,80px);<br style=3D=
+"font-size:inherit">    background:var(--panel2);border:1px solid var(--acc=
+ent);border-radius:12px;<br style=3D"font-size:inherit">    padding:12px 22=
+px;font-size:13.5px;font-weight:600;z-index:200;<br style=3D"font-size:inhe=
+rit">    opacity:0;transition:.3s;box-shadow:0 8px 30px rgba(0,0,0,.5);<br =
+style=3D"font-size:inherit">  }<br style=3D"font-size:inherit">  .toast.sho=
+w{transform:translate(-50%,0);opacity:1}<br style=3D"font-size:inherit"><br=
+ style=3D"font-size:inherit">  /* ---------- FOOTER ---------- */<br style=
+=3D"font-size:inherit">  footer{<br style=3D"font-size:inherit">    border-=
+top:1px solid #23233a;padding:34px 24px;text-align:center;<br style=3D"font=
+-size:inherit">    color:var(--muted);font-size:12.5px;<br style=3D"font-si=
+ze:inherit">  }<br style=3D"font-size:inherit">  footer b{<br style=3D"font=
+-size:inherit">    display:block;margin-bottom:6px;font-size:13px;letter-sp=
+acing:2px;<br style=3D"font-size:inherit">    background:linear-gradient(90=
+deg,var(--accent),var(--accent2));<br style=3D"font-size:inherit">    -webk=
+it-background-clip:text;background-clip:text;color:transparent;<br style=3D=
+"font-size:inherit">  }<br style=3D"font-size:inherit"><br style=3D"font-si=
+ze:inherit">  @media(max-width:640px){<br style=3D"font-size:inherit">    h=
+eader{padding:12px 16px;gap:10px}<br style=3D"font-size:inherit">    .logo =
+b{font-size:12px;letter-spacing:1px}<br style=3D"font-size:inherit">    .lo=
+go span{display:none}<br style=3D"font-size:inherit">    .search{padding:8p=
+x 12px}<br style=3D"font-size:inherit">    .cart-btn{padding:9px 14px;font-=
+size:13px}<br style=3D"font-size:inherit">    .hero{padding:56px 20px 44px}=
+<br style=3D"font-size:inherit">    .grid{grid-template-columns:repeat(auto=
+-fill,minmax(160px,1fr));gap:14px;padding:0 16px 60px}<br style=3D"font-siz=
+e:inherit">    .thumb{height:130px;font-size:48px}<br style=3D"font-size:in=
+herit">    .card-body{padding:12px}<br style=3D"font-size:inherit">    .car=
+d-body h3{font-size:13.5px}<br style=3D"font-size:inherit">    .desc{displa=
+y:none}<br style=3D"font-size:inherit">    .price{font-size:16px}<br style=
+=3D"font-size:inherit">    .add{padding:7px 10px;font-size:12px}<br style=
+=3D"font-size:inherit">  }<br style=3D"font-size:inherit">&lt;/style&gt;<br=
+ style=3D"font-size:inherit">&lt;/head&gt;<br style=3D"font-size:inherit">&=
+lt;body&gt;<br style=3D"font-size:inherit"><br style=3D"font-size:inherit">=
+&lt;header&gt;<br style=3D"font-size:inherit">  &lt;div class=3D&quot;logo&=
+quot;&gt;<br style=3D"font-size:inherit">    &lt;b&gt;CLINTON&#39;S ESTHETI=
+C WORLD&lt;/b&gt;<br style=3D"font-size:inherit">    &lt;span&gt;Gaming &am=
+p; Smart Lighting&lt;/span&gt;<br style=3D"font-size:inherit">  &lt;/div&gt=
+;<br style=3D"font-size:inherit">  &lt;div class=3D&quot;search&quot;&gt;<b=
+r style=3D"font-size:inherit">    &lt;span&gt;=F0=9F=94=8D&lt;/span&gt;<br =
+style=3D"font-size:inherit">    &lt;input id=3D&quot;search&quot; type=3D&q=
+uot;text&quot; placeholder=3D&quot;Search consoles, lights, accessories...&=
+quot;&gt;<br style=3D"font-size:inherit">  &lt;/div&gt;<br style=3D"font-si=
+ze:inherit">  &lt;button class=3D&quot;cart-btn&quot; id=3D&quot;cartBtn&qu=
+ot;&gt;<br style=3D"font-size:inherit">    =F0=9F=9B=92 Cart<br style=3D"fo=
+nt-size:inherit">    &lt;span class=3D&quot;badge&quot; id=3D&quot;cartCoun=
+t&quot;&gt;0&lt;/span&gt;<br style=3D"font-size:inherit">  &lt;/button&gt;<=
+br style=3D"font-size:inherit">&lt;/header&gt;<br style=3D"font-size:inheri=
+t"><br style=3D"font-size:inherit">&lt;section class=3D&quot;hero&quot;&gt;=
+<br style=3D"font-size:inherit">  &lt;h1&gt;Level Up Your &lt;em&gt;Setup&l=
+t;/em&gt;&lt;/h1&gt;<br style=3D"font-size:inherit">  &lt;p&gt;Consoles, RG=
+B room lighting, smart bulbs, and pro gaming gear =E2=80=94 all in one plac=
+e. Free shipping over $100.&lt;/p&gt;<br style=3D"font-size:inherit">  &lt;=
+button class=3D&quot;hero-cta&quot; onclick=3D&quot;document.getElementById=
+(&#39;shop&#39;).scrollIntoView({behavior:&#39;smooth&#39;})&quot;&gt;Shop =
+Now&lt;/button&gt;<br style=3D"font-size:inherit">&lt;/section&gt;<br style=
+=3D"font-size:inherit"><br style=3D"font-size:inherit">&lt;div class=3D&quo=
+t;toolbar&quot; id=3D&quot;shop&quot;&gt;<br style=3D"font-size:inherit">  =
+&lt;button class=3D&quot;pill active&quot; data-cat=3D&quot;all&quot;&gt;Al=
+l Products&lt;/button&gt;<br style=3D"font-size:inherit">  &lt;button class=
+=3D&quot;pill&quot; data-cat=3D&quot;consoles&quot;&gt;Gaming Consoles&lt;/=
+button&gt;<br style=3D"font-size:inherit">  &lt;button class=3D&quot;pill&q=
+uot; data-cat=3D&quot;lights&quot;&gt;Room Lights&lt;/button&gt;<br style=
+=3D"font-size:inherit">  &lt;button class=3D&quot;pill&quot; data-cat=3D&qu=
+ot;bulbs&quot;&gt;Smart Bulbs&lt;/button&gt;<br style=3D"font-size:inherit"=
+>  &lt;button class=3D&quot;pill&quot; data-cat=3D&quot;accessories&quot;&g=
+t;Accessories&lt;/button&gt;<br style=3D"font-size:inherit">&lt;/div&gt;<br=
+ style=3D"font-size:inherit"><br style=3D"font-size:inherit">&lt;main class=
+=3D&quot;grid&quot; id=3D&quot;grid&quot;&gt;&lt;/main&gt;<br style=3D"font=
+-size:inherit"><br style=3D"font-size:inherit">&lt;footer&gt;<br style=3D"f=
+ont-size:inherit">  &lt;b&gt;CLINTON&#39;S ESTHETIC WORLD&lt;/b&gt;<br styl=
+e=3D"font-size:inherit">  Gaming consoles =C2=B7 Room lighting =C2=B7 Smart=
+ bulbs =C2=B7 Accessories<br style=3D"font-size:inherit">&lt;/footer&gt;<br=
+ style=3D"font-size:inherit"><br style=3D"font-size:inherit">&lt;!-- Cart d=
+rawer --&gt;<br style=3D"font-size:inherit">&lt;div class=3D&quot;overlay&q=
+uot; id=3D&quot;overlay&quot;&gt;&lt;/div&gt;<br style=3D"font-size:inherit=
+">&lt;aside class=3D&quot;drawer&quot; id=3D&quot;drawer&quot;&gt;<br style=
+=3D"font-size:inherit">  &lt;div class=3D&quot;drawer-head&quot;&gt;<br sty=
+le=3D"font-size:inherit">    &lt;h2&gt;Your Cart&lt;/h2&gt;<br style=3D"fon=
+t-size:inherit">    &lt;button class=3D&quot;close&quot; id=3D&quot;closeCa=
+rt&quot;&gt;=C3=97&lt;/button&gt;<br style=3D"font-size:inherit">  &lt;/div=
+&gt;<br style=3D"font-size:inherit">  &lt;div class=3D&quot;drawer-items&qu=
+ot; id=3D&quot;cartItems&quot;&gt;&lt;/div&gt;<br style=3D"font-size:inheri=
+t">  &lt;div class=3D&quot;drawer-foot&quot; id=3D&quot;cartFoot&quot;&gt;&=
+lt;/div&gt;<br style=3D"font-size:inherit">&lt;/aside&gt;<br style=3D"font-=
+size:inherit"><br style=3D"font-size:inherit">&lt;!-- Checkout modal --&gt;=
+<br style=3D"font-size:inherit">&lt;div class=3D&quot;modal&quot; id=3D&quo=
+t;modal&quot;&gt;<br style=3D"font-size:inherit">  &lt;div class=3D&quot;mo=
+dal-box&quot; id=3D&quot;modalBox&quot;&gt;&lt;/div&gt;<br style=3D"font-si=
+ze:inherit">&lt;/div&gt;<br style=3D"font-size:inherit"><br style=3D"font-s=
+ize:inherit">&lt;div class=3D&quot;toast&quot; id=3D&quot;toast&quot;&gt;&l=
+t;/div&gt;<br style=3D"font-size:inherit"><br style=3D"font-size:inherit">&=
+lt;script&gt;<br style=3D"font-size:inherit">/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D PRODUCT DATA =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */<br style=3D"=
+font-size:inherit">const CAT_LABELS =3D {<br style=3D"font-size:inherit">  =
+consoles: &#39;Gaming Consoles&#39;,<br style=3D"font-size:inherit">  light=
+s: &#39;Room Lights&#39;,<br style=3D"font-size:inherit">  bulbs: &#39;Smar=
+t Bulbs&#39;,<br style=3D"font-size:inherit">  accessories: &#39;Accessorie=
+s&#39;<br style=3D"font-size:inherit">};<br style=3D"font-size:inherit"><br=
+ style=3D"font-size:inherit">const PRODUCTS =3D [<br style=3D"font-size:inh=
+erit">  // Consoles<br style=3D"font-size:inherit">  {id:1,  name:&#39;Play=
+Station 5 Slim&#39;,        cat:&#39;consoles&#39;,    price:499.99, emoji:=
+&#39;=F0=9F=8E=AE&#39;, tag:&#39;Best Seller&#39;, desc:&#39;1TB SSD, 4K ga=
+ming, DualSense included&#39;},<br style=3D"font-size:inherit">  {id:2,  na=
+me:&#39;Xbox Series X&#39;,             cat:&#39;consoles&#39;,    price:47=
+9.99, emoji:&#39;=F0=9F=95=B9=EF=B8=8F&#39;, tag:&#39;&#39;,            des=
+c:&#39;12 TFLOPS, 1TB SSD, Game Pass ready&#39;},<br style=3D"font-size:inh=
+erit">  {id:3,  name:&#39;Nintendo Switch OLED&#39;,      cat:&#39;consoles=
+&#39;,    price:349.99, emoji:&#39;=F0=9F=91=BE&#39;, tag:&#39;New&#39;,   =
+      desc:&#39;7&quot; OLED screen, handheld + docked&#39;},<br style=3D"f=
+ont-size:inherit">  {id:4,  name:&#39;Retro Mini Console&#39;,        cat:&=
+#39;consoles&#39;,    price:89.99,  emoji:&#39;=F0=9F=93=BA&#39;, tag:&#39;=
+Sale&#39;, old:119.99, desc:&#39;200+ built-in classics, HDMI output&#39;},=
+<br style=3D"font-size:inherit">  // Room lights<br style=3D"font-size:inhe=
+rit">  {id:5,  name:&#39;RGB LED Strip 5m&#39;,          cat:&#39;lights&#3=
+9;,      price:29.99,  emoji:&#39;=F0=9F=92=A1&#39;, tag:&#39;Best Seller&#=
+39;, desc:&#39;App control, music sync, 16M colors&#39;},<br style=3D"font-=
+size:inherit">  {id:6,  name:&#39;&quot;Game On&quot; Neon Sign&#39;,      =
+ cat:&#39;lights&#39;,      price:44.99,  emoji:&#39;=E2=9A=A1&#39;, tag:&#=
+39;&#39;,            desc:&#39;USB powered, wall mount, warm glow&#39;},<br=
+ style=3D"font-size:inherit">  {id:7,  name:&#39;Galaxy Star Projector&#39;=
+,     cat:&#39;lights&#39;,      price:59.99,  emoji:&#39;=F0=9F=8C=8C&#39;=
+, tag:&#39;New&#39;,         desc:&#39;Nebula + stars, Bluetooth speaker, r=
+emote&#39;},<br style=3D"font-size:inherit">  {id:8,  name:&#39;Hexagon Wal=
+l Panels (6pk)&#39;, cat:&#39;lights&#39;,      price:79.99,  emoji:&#39;=
+=F0=9F=94=B7&#39;, tag:&#39;&#39;,            desc:&#39;Modular touch panel=
+s, 16M colors&#39;},<br style=3D"font-size:inherit">  // Smart bulbs<br sty=
+le=3D"font-size:inherit">  {id:9,  name:&#39;Wi-Fi Smart Bulb 4-Pack&#39;, =
+  cat:&#39;bulbs&#39;,       price:39.99,  emoji:&#39;=F0=9F=92=A1&#39;, ta=
+g:&#39;Best Seller&#39;, desc:&#39;Alexa &amp; Google, dimmable, no hub nee=
+ded&#39;},<br style=3D"font-size:inherit">  {id:10, name:&#39;RGB Color Sma=
+rt Bulb&#39;,      cat:&#39;bulbs&#39;,       price:14.99,  emoji:&#39;=F0=
+=9F=8C=88&#39;, tag:&#39;&#39;,            desc:&#39;E26 base, 16M colors, =
+app + voice control&#39;},<br style=3D"font-size:inherit">  {id:11, name:&#=
+39;Motion Sensor Smart Bulb&#39;,  cat:&#39;bulbs&#39;,       price:22.99, =
+ emoji:&#39;=F0=9F=91=81=EF=B8=8F&#39;, tag:&#39;New&#39;,         desc:&#3=
+9;Auto-on when you enter, energy saving&#39;},<br style=3D"font-size:inheri=
+t">  {id:12, name:&#39;Smart Plug + Bulb Bundle&#39;,  cat:&#39;bulbs&#39;,=
+       price:34.99,  emoji:&#39;=F0=9F=94=8C&#39;, tag:&#39;Sale&#39;, old:=
+44.99, desc:&#39;Starter kit, schedules &amp; routines&#39;},<br style=3D"f=
+ont-size:inherit">  // Accessories<br style=3D"font-size:inherit">  {id:13,=
+ name:&#39;Wireless Gaming Headset&#39;,   cat:&#39;accessories&#39;, price=
+:89.99,  emoji:&#39;=F0=9F=8E=A7&#39;, tag:&#39;Best Seller&#39;, desc:&#39=
+;7.1 surround, 30h battery, noise-cancel mic&#39;},<br style=3D"font-size:i=
+nherit">  {id:14, name:&#39;Pro Wireless Controller&#39;,   cat:&#39;access=
+ories&#39;, price:64.99,  emoji:&#39;=F0=9F=8E=AE&#39;, tag:&#39;&#39;,    =
+        desc:&#39;Hall-effect sticks, back paddles, PC + console&#39;},<br =
+style=3D"font-size:inherit">  {id:15, name:&#39;Gaming Mouse 16K DPI&#39;, =
+     cat:&#39;accessories&#39;, price:49.99,  emoji:&#39;=F0=9F=96=B1=EF=B8=
+=8F&#39;, tag:&#39;&#39;,            desc:&#39;RGB, 8 programmable buttons,=
+ lightweight&#39;},<br style=3D"font-size:inherit">  {id:16, name:&#39;Mech=
+anical Keyboard TKL&#39;,   cat:&#39;accessories&#39;, price:99.99,  emoji:=
+&#39;=E2=8C=A8=EF=B8=8F&#39;, tag:&#39;New&#39;,         desc:&#39;Hot-swap=
+ switches, RGB, aluminum frame&#39;}<br style=3D"font-size:inherit">];<br s=
+tyle=3D"font-size:inherit"><br style=3D"font-size:inherit">/* =3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D STATE =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */<br s=
+tyle=3D"font-size:inherit">let cart =3D JSON.parse(localStorage.getItem(&#3=
+9;cew_cart&#39;) || &#39;{}&#39;);<br style=3D"font-size:inherit">let activ=
+eCat =3D &#39;all&#39;;<br style=3D"font-size:inherit">let searchTerm =3D &=
+#39;&#39;;<br style=3D"font-size:inherit"><br style=3D"font-size:inherit">c=
+onst $ =3D id =3D&gt; document.getElementById(id);<br style=3D"font-size:in=
+herit">const money =3D n =3D&gt; &#39;$&#39; + n.toFixed(2);<br style=3D"fo=
+nt-size:inherit">const findProduct =3D id =3D&gt; PRODUCTS.find(p =3D&gt; <=
+a href=3D"http://p.id">p.id</a> =3D=3D=3D Number(id));<br style=3D"font-siz=
+e:inherit"><br style=3D"font-size:inherit">/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D RENDER PRODUCTS =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */<br style=
+=3D"font-size:inherit">function renderProducts(){<br style=3D"font-size:inh=
+erit">  const grid =3D $(&#39;grid&#39;);<br style=3D"font-size:inherit">  =
+const list =3D PRODUCTS.filter(p =3D&gt;<br style=3D"font-size:inherit">   =
+ (activeCat =3D=3D=3D &#39;all&#39; || <a href=3D"http://p.cat">p.cat</a> =
+=3D=3D=3D activeCat) &amp;&amp;<br style=3D"font-size:inherit">    p.name.t=
+oLowerCase().includes(searchTerm.toLowerCase())<br style=3D"font-size:inher=
+it">  );<br style=3D"font-size:inherit"><br style=3D"font-size:inherit">  i=
+f(!list.length){<br style=3D"font-size:inherit">    grid.innerHTML =3D &#39=
+;&lt;div class=3D&quot;empty-msg&quot;&gt;No products found. Try a differen=
+t search.&lt;/div&gt;&#39;;<br style=3D"font-size:inherit">    return;<br s=
+tyle=3D"font-size:inherit">  }<br style=3D"font-size:inherit"><br style=3D"=
+font-size:inherit">  grid.innerHTML =3D list.map(p =3D&gt; {<br style=3D"fo=
+nt-size:inherit">    const tagClass =3D p.tag =3D=3D=3D &#39;Sale&#39; ? &#=
+39;sale&#39; : p.tag =3D=3D=3D &#39;New&#39; ? &#39;new&#39; : &#39;best&#3=
+9;;<br style=3D"font-size:inherit">    return `<br style=3D"font-size:inher=
+it">      &lt;article class=3D&quot;card&quot;&gt;<br style=3D"font-size:in=
+herit">        &lt;div class=3D&quot;thumb ${<a href=3D"http://p.cat">p.cat=
+</a>}&quot;&gt;<br style=3D"font-size:inherit">          ${p.tag ? `&lt;spa=
+n class=3D&quot;tag ${tagClass}&quot;&gt;${p.tag}&lt;/span&gt;` : &#39;&#39=
+;}<br style=3D"font-size:inherit">          ${p.emoji}<br style=3D"font-siz=
+e:inherit">        &lt;/div&gt;<br style=3D"font-size:inherit">        &lt;=
+div class=3D&quot;card-body&quot;&gt;<br style=3D"font-size:inherit">      =
+    &lt;span class=3D&quot;cat-label&quot;&gt;${CAT_LABELS[<a href=3D"http:=
+//p.cat">p.cat</a>]}&lt;/span&gt;<br style=3D"font-size:inherit">          =
+&lt;h3&gt;${<a href=3D"http://p.name">p.name</a>}&lt;/h3&gt;<br style=3D"fo=
+nt-size:inherit">          &lt;p class=3D&quot;desc&quot;&gt;${p.desc}&lt;/=
+p&gt;<br style=3D"font-size:inherit">          &lt;div class=3D&quot;row&qu=
+ot;&gt;<br style=3D"font-size:inherit">            &lt;div&gt;<br style=3D"=
+font-size:inherit">              &lt;span class=3D&quot;price&quot;&gt;${mo=
+ney(p.price)}&lt;/span&gt;<br style=3D"font-size:inherit">              ${p=
+.old ? `&lt;span class=3D&quot;old&quot;&gt;${money(p.old)}&lt;/span&gt;` :=
+ &#39;&#39;}<br style=3D"font-size:inherit">            &lt;/div&gt;<br sty=
+le=3D"font-size:inherit">            &lt;button class=3D&quot;add&quot; onc=
+lick=3D&quot;addToCart(${<a href=3D"http://p.id">p.id</a>})&quot;&gt;Add&lt=
+;/button&gt;<br style=3D"font-size:inherit">          &lt;/div&gt;<br style=
+=3D"font-size:inherit">        &lt;/div&gt;<br style=3D"font-size:inherit">=
+      &lt;/article&gt;`;<br style=3D"font-size:inherit">  }).join(&#39;&#39=
+;);<br style=3D"font-size:inherit">}<br style=3D"font-size:inherit"><br sty=
+le=3D"font-size:inherit">/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D CART =3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */<br style=3D"font-size:inherit">functio=
+n saveCart(){<br style=3D"font-size:inherit">  localStorage.setItem(&#39;ce=
+w_cart&#39;, JSON.stringify(cart));<br style=3D"font-size:inherit">}<br sty=
+le=3D"font-size:inherit"><br style=3D"font-size:inherit">function cartCount=
+(){<br style=3D"font-size:inherit">  return Object.values(cart).reduce((a, =
+b) =3D&gt; a + b, 0);<br style=3D"font-size:inherit">}<br style=3D"font-siz=
+e:inherit"><br style=3D"font-size:inherit">function cartSubtotal(){<br styl=
+e=3D"font-size:inherit">  return Object.entries(cart).reduce((sum, [id, qty=
+]) =3D&gt; {<br style=3D"font-size:inherit">    const p =3D findProduct(id)=
+;<br style=3D"font-size:inherit">    return p ? sum + p.price * qty : sum;<=
+br style=3D"font-size:inherit">  }, 0);<br style=3D"font-size:inherit">}<br=
+ style=3D"font-size:inherit"><br style=3D"font-size:inherit">function addTo=
+Cart(id){<br style=3D"font-size:inherit">  cart[id] =3D (cart[id] || 0) + 1=
+;<br style=3D"font-size:inherit">  saveCart();<br style=3D"font-size:inheri=
+t">  renderCart();<br style=3D"font-size:inherit">  toast(`${findProduct(id=
+).name} added to cart`);<br style=3D"font-size:inherit">  openCart();<br st=
+yle=3D"font-size:inherit">}<br style=3D"font-size:inherit"><br style=3D"fon=
+t-size:inherit">function changeQty(id, delta){<br style=3D"font-size:inheri=
+t">  cart[id] =3D (cart[id] || 0) + delta;<br style=3D"font-size:inherit"> =
+ if(cart[id] &lt;=3D 0) delete cart[id];<br style=3D"font-size:inherit">  s=
+aveCart();<br style=3D"font-size:inherit">  renderCart();<br style=3D"font-=
+size:inherit">}<br style=3D"font-size:inherit"><br style=3D"font-size:inher=
+it">function removeItem(id){<br style=3D"font-size:inherit">  delete cart[i=
+d];<br style=3D"font-size:inherit">  saveCart();<br style=3D"font-size:inhe=
+rit">  renderCart();<br style=3D"font-size:inherit">}<br style=3D"font-size=
+:inherit"><br style=3D"font-size:inherit">function renderCart(){<br style=
+=3D"font-size:inherit">  const itemsEl =3D $(&#39;cartItems&#39;);<br style=
+=3D"font-size:inherit">  const footEl =3D $(&#39;cartFoot&#39;);<br style=
+=3D"font-size:inherit">  $(&#39;cartCount&#39;).textContent =3D cartCount()=
+;<br style=3D"font-size:inherit"><br style=3D"font-size:inherit">  const en=
+tries =3D Object.entries(cart);<br style=3D"font-size:inherit"><br style=3D=
+"font-size:inherit">  if(!entries.length){<br style=3D"font-size:inherit"> =
+   itemsEl.innerHTML =3D &#39;&lt;div class=3D&quot;cart-empty&quot;&gt;You=
+r cart is empty.&lt;br&gt;Time to gear up. =F0=9F=8E=AE&lt;/div&gt;&#39;;<b=
+r style=3D"font-size:inherit">    footEl.innerHTML =3D &#39;&#39;;<br style=
+=3D"font-size:inherit">    return;<br style=3D"font-size:inherit">  }<br st=
+yle=3D"font-size:inherit"><br style=3D"font-size:inherit">  itemsEl.innerHT=
+ML =3D entries.map(([id, qty]) =3D&gt; {<br style=3D"font-size:inherit">   =
+ const p =3D findProduct(id);<br style=3D"font-size:inherit">    if(!p) ret=
+urn &#39;&#39;;<br style=3D"font-size:inherit">    return `<br style=3D"fon=
+t-size:inherit">      &lt;div class=3D&quot;cart-item&quot;&gt;<br style=3D=
+"font-size:inherit">        &lt;div class=3D&quot;cart-thumb ${<a href=3D"h=
+ttp://p.cat">p.cat</a>}&quot;&gt;${p.emoji}&lt;/div&gt;<br style=3D"font-si=
+ze:inherit">        &lt;div class=3D&quot;cart-info&quot;&gt;<br style=3D"f=
+ont-size:inherit">          &lt;h4&gt;${<a href=3D"http://p.name">p.name</a=
+>}&lt;/h4&gt;<br style=3D"font-size:inherit">          &lt;div class=3D&quo=
+t;p&quot;&gt;${money(p.price)}&lt;/div&gt;<br style=3D"font-size:inherit"> =
+         &lt;div class=3D&quot;qty&quot;&gt;<br style=3D"font-size:inherit"=
+>            &lt;button onclick=3D&quot;changeQty(${id}, -1)&quot;&gt;=E2=
+=88=92&lt;/button&gt;<br style=3D"font-size:inherit">            &lt;span&g=
+t;${qty}&lt;/span&gt;<br style=3D"font-size:inherit">            &lt;button=
+ onclick=3D&quot;changeQty(${id}, 1)&quot;&gt;+&lt;/button&gt;<br style=3D"=
+font-size:inherit">            &lt;button class=3D&quot;remove&quot; onclic=
+k=3D&quot;removeItem(${id})&quot;&gt;Remove&lt;/button&gt;<br style=3D"font=
+-size:inherit">          &lt;/div&gt;<br style=3D"font-size:inherit">      =
+  &lt;/div&gt;<br style=3D"font-size:inherit">      &lt;/div&gt;`;<br style=
+=3D"font-size:inherit">  }).join(&#39;&#39;);<br style=3D"font-size:inherit=
+"><br style=3D"font-size:inherit">  const sub =3D cartSubtotal();<br style=
+=3D"font-size:inherit">  const shipping =3D sub &gt;=3D 100 ? 0 : 9.99;<br =
+style=3D"font-size:inherit">  const total =3D sub + shipping;<br style=3D"f=
+ont-size:inherit"><br style=3D"font-size:inherit">  footEl.innerHTML =3D `<=
+br style=3D"font-size:inherit">    &lt;div class=3D&quot;line&quot;&gt;&lt;=
+span&gt;Subtotal&lt;/span&gt;&lt;span&gt;${money(sub)}&lt;/span&gt;&lt;/div=
+&gt;<br style=3D"font-size:inherit">    &lt;div class=3D&quot;line&quot;&gt=
+;&lt;span&gt;Shipping&lt;/span&gt;&lt;span&gt;${shipping =3D=3D=3D 0 ? &#39=
+;FREE&#39; : money(shipping)}&lt;/span&gt;&lt;/div&gt;<br style=3D"font-siz=
+e:inherit">    ${shipping &gt; 0 ? `&lt;div class=3D&quot;line&quot; style=
+=3D&quot;color:var(--accent2)&quot;&gt;Add ${money(100 - sub)} for free shi=
+pping&lt;/div&gt;` : &#39;&#39;}<br style=3D"font-size:inherit">    &lt;div=
+ class=3D&quot;line total&quot;&gt;&lt;span&gt;Total&lt;/span&gt;&lt;span&g=
+t;${money(total)}&lt;/span&gt;&lt;/div&gt;<br style=3D"font-size:inherit"> =
+   &lt;button class=3D&quot;checkout-btn&quot; onclick=3D&quot;openCheckout=
+()&quot;&gt;Checkout&lt;/button&gt;<br style=3D"font-size:inherit">  `;<br =
+style=3D"font-size:inherit">}<br style=3D"font-size:inherit"><br style=3D"f=
+ont-size:inherit">/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D DRAWER =3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D */<br style=3D"font-size:inherit">function open=
+Cart(){<br style=3D"font-size:inherit">  $(&#39;drawer&#39;).classList.add(=
+&#39;show&#39;);<br style=3D"font-size:inherit">  $(&#39;overlay&#39;).clas=
+sList.add(&#39;show&#39;);<br style=3D"font-size:inherit">}<br style=3D"fon=
+t-size:inherit">function closeCart(){<br style=3D"font-size:inherit">  $(&#=
+39;drawer&#39;).classList.remove(&#39;show&#39;);<br style=3D"font-size:inh=
+erit">  $(&#39;overlay&#39;).classList.remove(&#39;show&#39;);<br style=3D"=
+font-size:inherit">}<br style=3D"font-size:inherit"><br style=3D"font-size:=
+inherit">/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D CHECKOUT =3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D */<br style=3D"font-size:inherit">function openChecko=
+ut(){<br style=3D"font-size:inherit">  if(!cartCount()) return;<br style=3D=
+"font-size:inherit">  const sub =3D cartSubtotal();<br style=3D"font-size:i=
+nherit">  const shipping =3D sub &gt;=3D 100 ? 0 : 9.99;<br style=3D"font-s=
+ize:inherit">  const total =3D sub + shipping;<br style=3D"font-size:inheri=
+t"><br style=3D"font-size:inherit">  $(&#39;modalBox&#39;).innerHTML =3D `<=
+br style=3D"font-size:inherit">    &lt;h2&gt;Checkout&lt;/h2&gt;<br style=
+=3D"font-size:inherit">    &lt;p class=3D&quot;sub&quot;&gt;Total: &lt;stro=
+ng style=3D&quot;color:var(--accent2)&quot;&gt;${money(total)}&lt;/strong&g=
+t; =C2=B7 ${cartCount()} item(s)&lt;/p&gt;<br style=3D"font-size:inherit"> =
+   &lt;form id=3D&quot;checkoutForm&quot;&gt;<br style=3D"font-size:inherit=
+">      &lt;div class=3D&quot;field&quot;&gt;<br style=3D"font-size:inherit=
+">        &lt;label&gt;Full Name&lt;/label&gt;<br style=3D"font-size:inheri=
+t">        &lt;input required type=3D&quot;text&quot; placeholder=3D&quot;A=
+lex Rivera&quot;&gt;<br style=3D"font-size:inherit">      &lt;/div&gt;<br s=
+tyle=3D"font-size:inherit">      &lt;div class=3D&quot;field&quot;&gt;<br s=
+tyle=3D"font-size:inherit">        &lt;label&gt;Email&lt;/label&gt;<br styl=
+e=3D"font-size:inherit">        &lt;input required type=3D&quot;email&quot;=
+ placeholder=3D&quot;<a href=3D"mailto:alex@example.com">alex@example.com</=
+a>&quot;&gt;<br style=3D"font-size:inherit">      &lt;/div&gt;<br style=3D"=
+font-size:inherit">      &lt;div class=3D&quot;field&quot;&gt;<br style=3D"=
+font-size:inherit">        &lt;label&gt;Shipping Address&lt;/label&gt;<br s=
+tyle=3D"font-size:inherit">        &lt;input required type=3D&quot;text&quo=
+t; placeholder=3D&quot;123 Neon Street, Dubai&quot;&gt;<br style=3D"font-si=
+ze:inherit">      &lt;/div&gt;<br style=3D"font-size:inherit">      &lt;div=
+ class=3D&quot;field&quot;&gt;<br style=3D"font-size:inherit">        &lt;l=
+abel&gt;Card Number&lt;/label&gt;<br style=3D"font-size:inherit">        &l=
+t;input required type=3D&quot;text&quot; inputmode=3D&quot;numeric&quot; pl=
+aceholder=3D&quot;4242 4242 4242 4242&quot; maxlength=3D&quot;19&quot;&gt;<=
+br style=3D"font-size:inherit">      &lt;/div&gt;<br style=3D"font-size:inh=
+erit">      &lt;div class=3D&quot;two&quot;&gt;<br style=3D"font-size:inher=
+it">        &lt;div class=3D&quot;field&quot;&gt;<br style=3D"font-size:inh=
+erit">          &lt;label&gt;Expiry&lt;/label&gt;<br style=3D"font-size:inh=
+erit">          &lt;input required type=3D&quot;text&quot; placeholder=3D&q=
+uot;MM/YY&quot; maxlength=3D&quot;5&quot;&gt;<br style=3D"font-size:inherit=
+">        &lt;/div&gt;<br style=3D"font-size:inherit">        &lt;div class=
+=3D&quot;field&quot;&gt;<br style=3D"font-size:inherit">          &lt;label=
+&gt;CVC&lt;/label&gt;<br style=3D"font-size:inherit">          &lt;input re=
+quired type=3D&quot;text&quot; inputmode=3D&quot;numeric&quot; placeholder=
+=3D&quot;123&quot; maxlength=3D&quot;4&quot;&gt;<br style=3D"font-size:inhe=
+rit">        &lt;/div&gt;<br style=3D"font-size:inherit">      &lt;/div&gt;=
+<br style=3D"font-size:inherit">      &lt;button type=3D&quot;submit&quot; =
+class=3D&quot;checkout-btn&quot; style=3D&quot;width:100%&quot;&gt;Place Or=
+der =E2=80=94 ${money(total)}&lt;/button&gt;<br style=3D"font-size:inherit"=
+>      &lt;p style=3D&quot;text-align:center;color:var(--muted);font-size:1=
+1px;margin-top:12px&quot;&gt;<br style=3D"font-size:inherit">        Demo c=
+heckout =E2=80=94 no real payment is processed<br style=3D"font-size:inheri=
+t">      &lt;/p&gt;<br style=3D"font-size:inherit">    &lt;/form&gt;<br sty=
+le=3D"font-size:inherit">  `;<br style=3D"font-size:inherit"><br style=3D"f=
+ont-size:inherit">  $(&#39;modal&#39;).classList.add(&#39;show&#39;);<br st=
+yle=3D"font-size:inherit">  $(&#39;checkoutForm&#39;).addEventListener(&#39=
+;submit&#39;, e =3D&gt; {<br style=3D"font-size:inherit">    e.preventDefau=
+lt();<br style=3D"font-size:inherit">    placeOrder();<br style=3D"font-siz=
+e:inherit">  });<br style=3D"font-size:inherit">}<br style=3D"font-size:inh=
+erit"><br style=3D"font-size:inherit">function placeOrder(){<br style=3D"fo=
+nt-size:inherit">  const orderNum =3D &#39;CEW-&#39; + Math.floor(100000 + =
+Math.random() * 900000);<br style=3D"font-size:inherit">  cart =3D {};<br s=
+tyle=3D"font-size:inherit">  saveCart();<br style=3D"font-size:inherit">  r=
+enderCart();<br style=3D"font-size:inherit">  closeCart();<br style=3D"font=
+-size:inherit"><br style=3D"font-size:inherit">  $(&#39;modalBox&#39;).inne=
+rHTML =3D `<br style=3D"font-size:inherit">    &lt;div class=3D&quot;succes=
+s&quot;&gt;<br style=3D"font-size:inherit">      &lt;div class=3D&quot;chec=
+k&quot;&gt;=E2=9C=93&lt;/div&gt;<br style=3D"font-size:inherit">      &lt;h=
+2&gt;Order Confirmed!&lt;/h2&gt;<br style=3D"font-size:inherit">      &lt;p=
+&gt;Thanks for shopping with Clinton&#39;s Esthetic World.&lt;/p&gt;<br sty=
+le=3D"font-size:inherit">      &lt;p&gt;Order number:&lt;/p&gt;<br style=3D=
+"font-size:inherit">      &lt;div class=3D&quot;order-num&quot;&gt;${orderN=
+um}&lt;/div&gt;<br style=3D"font-size:inherit">      &lt;p style=3D&quot;ma=
+rgin-top:14px&quot;&gt;A confirmation email is on its way.&lt;/p&gt;<br sty=
+le=3D"font-size:inherit">      &lt;button class=3D&quot;checkout-btn&quot; =
+style=3D&quot;width:100%;margin-top:20px&quot; onclick=3D&quot;closeModal()=
+&quot;&gt;Continue Shopping&lt;/button&gt;<br style=3D"font-size:inherit"> =
+   &lt;/div&gt;<br style=3D"font-size:inherit">  `;<br style=3D"font-size:i=
+nherit">}<br style=3D"font-size:inherit"><br style=3D"font-size:inherit">fu=
+nction closeModal(){<br style=3D"font-size:inherit">  $(&#39;modal&#39;).cl=
+assList.remove(&#39;show&#39;);<br style=3D"font-size:inherit">}<br style=
+=3D"font-size:inherit"><br style=3D"font-size:inherit">/* =3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D TOAST =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */<br styl=
+e=3D"font-size:inherit">let toastTimer;<br style=3D"font-size:inherit">func=
+tion toast(msg){<br style=3D"font-size:inherit">  const el =3D $(&#39;toast=
+&#39;);<br style=3D"font-size:inherit">  el.textContent =3D msg;<br style=
+=3D"font-size:inherit">  el.classList.add(&#39;show&#39;);<br style=3D"font=
+-size:inherit">  clearTimeout(toastTimer);<br style=3D"font-size:inherit"> =
+ toastTimer =3D setTimeout(() =3D&gt; el.classList.remove(&#39;show&#39;), =
+2200);<br style=3D"font-size:inherit">}<br style=3D"font-size:inherit"><br =
+style=3D"font-size:inherit">/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D EVENTS =
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */<br style=3D"font-size:inherit">docu=
+ment.querySelectorAll(&#39;.pill&#39;).forEach(pill =3D&gt; {<br style=3D"f=
+ont-size:inherit">  pill.addEventListener(&#39;click&#39;, () =3D&gt; {<br =
+style=3D"font-size:inherit">    document.querySelectorAll(&#39;.pill&#39;).=
+forEach(p =3D&gt; p.classList.remove(&#39;active&#39;));<br style=3D"font-s=
+ize:inherit">    pill.classList.add(&#39;active&#39;);<br style=3D"font-siz=
+e:inherit">    activeCat =3D <a href=3D"http://pill.dataset.cat">pill.datas=
+et.cat</a>;<br style=3D"font-size:inherit">    renderProducts();<br style=
+=3D"font-size:inherit">  });<br style=3D"font-size:inherit">});<br style=3D=
+"font-size:inherit"><br style=3D"font-size:inherit">$(&#39;search&#39;).add=
+EventListener(&#39;input&#39;, e =3D&gt; {<br style=3D"font-size:inherit"> =
+ searchTerm =3D e.target.value;<br style=3D"font-size:inherit">  renderProd=
+ucts();<br style=3D"font-size:inherit">});<br style=3D"font-size:inherit"><=
+br style=3D"font-size:inherit">$(&#39;cartBtn&#39;).addEventListener(&#39;c=
+lick&#39;, openCart);<br style=3D"font-size:inherit">$(&#39;closeCart&#39;)=
+.addEventListener(&#39;click&#39;, closeCart);<br style=3D"font-size:inheri=
+t">$(&#39;overlay&#39;).addEventListener(&#39;click&#39;, () =3D&gt; {<br s=
+tyle=3D"font-size:inherit">  closeCart();<br style=3D"font-size:inherit">  =
+closeModal();<br style=3D"font-size:inherit">});<br style=3D"font-size:inhe=
+rit">document.addEventListener(&#39;keydown&#39;, e =3D&gt; {<br style=3D"f=
+ont-size:inherit">  if(e.key =3D=3D=3D &#39;Escape&#39;){ closeCart(); clos=
+eModal(); }<br style=3D"font-size:inherit">});<br style=3D"font-size:inheri=
+t"><br style=3D"font-size:inherit">/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D =
+INIT =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */<br style=3D"font-size:inherit"=
+>renderProducts();<br style=3D"font-size:inherit">renderCart();<br style=3D=
+"font-size:inherit">&lt;/script&gt;<br style=3D"font-size:inherit">&lt;/bod=
+y&gt;<br style=3D"font-size:inherit">&lt;/html&gt;</div>
+
+--000000000000ecc80806624d618e--
